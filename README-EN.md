@@ -246,7 +246,7 @@ To make it accessible from anywhere, add its folder to the `PATH` environment va
 > [!WARNING]
 > When running with Deno, grant all permissions at startup; otherwise, the script will not be able to work with files and the network or run yt-dlp, which will cause errors. e.g.: `deno -A src/index.ts <args>`
 
-This option is suitable if you already have [Bun.sh][bun-link] or [Node.js 22.19+][nodejs-link] installed.
+This option is suitable if you already have [Bun.sh][bun-link] or [Node.js 22.24+][nodejs-link] installed.
 
 1. Install [Bun.sh][bun-link] or [Node.js][nodejs-link].
 2. Install `vot-cli` globally:
