@@ -7,5 +7,5 @@ export default {
   defaultLang: "en",
   defaultResLang: "ru",
   defaultSubsFormat: "srt",
-  version: "2.1.1",
+  version: "2.2.0",
 } satisfies ConfigSchema;

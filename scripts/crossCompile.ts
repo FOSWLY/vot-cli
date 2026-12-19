@@ -11,7 +11,7 @@ const platforms = [
 type Platform = (typeof platforms)[number];
 
 async function compile(platform: Platform) {
-  await $`bun build --compile --target=${platform} --minify --sourcemap ./src/index.ts --outfile ./build/${platform.replace("bun", "vot")}`;
+  await $`bun build --compile --target=${platform} --trim --minify --sourcemap ./src/index.ts --outfile ./build/${platform.replace("bun", "vot")}`;
 }
 
 await Promise.all(platforms.map(async (platform) => await compile(platform)));
